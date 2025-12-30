@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Brent Faiyaz – Fan Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    body{background:#050509;color:#f7f7ff;line-height:1.6}
+    header{background:linear-gradient(135deg,#111827,#4b1f5f);padding:3rem 1.5rem 2rem;text-align:center;position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(255,255,255,.08)}
+    header h1{font-size:2.4rem;letter-spacing:.08em;text-transform:uppercase}
+    header p{margin-top:.5rem;color:#d1d5db}
+    .tagline{font-style:italic;color:#a855f7;margin-top:.25rem}
+    main{max-width:960px;margin:0 auto;padding:2rem 1.5rem 4rem}
+    section{margin-bottom:2.5rem;padding:1.5rem;border-radius:1rem;background:rgba(15,23,42,.9);box-shadow:0 18px 45px rgba(0,0,0,.55);border:1px solid rgba(148,163,184,.3)}
+    h2{font-size:1.6rem;margin-bottom:.75rem;color:#e5e7eb}
+    h3{font-size:1.1rem;margin:.75rem 0 .25rem;color:#e5e7eb}
+    p{margin-bottom:.65rem;color:#e5e7eb}
+    ul{margin-left:1.25rem;margin-top:.4rem}
+    li{margin-bottom:.3rem}
+    .highlight{color:#fbbf24;font-weight:600}
+    .pill{display:inline-block;padding:.2rem .6rem;border-radius:999px;font-size:.75rem;margin:.1rem;background:rgba(55,65,81,.9);color:#e5e7eb}
+    .grid{display:grid;gap:1rem}
+    @media (min-width:720px){.grid-2{grid-template-columns:1.1fr 1fr}}
+    .card-soft{background:rgba(15,23,42,.85);border-radius:.9rem;padding:1rem;border:1px solid rgba(55,65,81,.9)}
+    .quote{border-left:3px solid #a855f7;padding-left:.9rem;margin:.7rem 0;color:#e5e7eb;font-style:italic}
+    a{color:#60a5fa;text-decoration:none}
+    a:hover{text-decoration:underline}
+    footer{padding:1.5rem;text-align:center;font-size:.8rem;color:#9ca3af;border-top:1px solid rgba(31,41,55,.9);background:#020617}
+    .hero-img{width:100%;max-height:260px;object-fit:cover;border-radius:.9rem;margin-bottom:1rem;border:1px solid rgba(148,163,184,.4);background:radial-gradient(circle at top,#4c1d95,#020617)}
+    .btn{display:inline-block;margin-top:.6rem;padding:.55rem 1rem;border-radius:999px;border:1px solid #a855f7;color:#f9fafb;text-decoration:none;font-size:.85rem;transition:.15s;background:transparent}
+    .btn:hover{background:#a855f7}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BRENT FAIYAZ</h1>
+    <p>R&amp;B singer • songwriter • visionary</p>
+    <p class="tagline">“Toxic, smooth &amp; way too honest.”</p>
+  </header>
+
+  <main>
+    <section class="grid grid-2">
+      <div>
+        <h2>Who is Brent Faiyaz?</h2>
+        <p>
+          Brent Faiyaz (Christopher Brent Wood) is an American singer, songwriter, and producer known for
+          his dreamy, often dark take on R&amp;B. Blending <span class="highlight">smooth vocals</span> with
+          <span class="highlight">confessional storytelling</span>, he’s built a cult-like fanbase without
+          chasing mainstream pop formulas.
+        </p>
+        <p>
+          His music often dives into love, ego, success, and the messiness in between — all over lush, minimal, sometimes
+          lo-fi production.
+        </p>
+        <a class="btn" href="https://open.spotify.com/artist/3tlXnStJ1fFhdScmQeLpuG" target="_blank" rel="noopener">
+          Listen on Spotify
+        </a>
+      </div>
+      <div>
+        <div class="hero-img"></div>
+        <div>
+          <span class="pill">R&amp;B</span>
+          <span class="pill">Alternative</span>
+          <span class="pill">Soul</span>
+          <span class="pill">Since the Sonder days</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Quick Facts</h2>
+      <div class="grid grid-2">
+        <div class="card-soft">
+          <h3>Basics</h3>
+          <ul>
+            <li><span class="highlight">Full name:</span> Christopher Brent Wood</li>
+            <li><span class="highlight">From:</span> Columbia, Maryland, USA</li>
+            <li><span class="highlight">Born:</span> Sep 19, 1995</li>
+            <li><span class="highlight">Active:</span> Mid-2010s – present</li>
+          </ul>
+        </div>
+        <div class="card-soft">
+          <h3>Sound &amp; Style</h3>
+          <ul>
+            <li>Dreamy, atmospheric production</li>
+            <li>Lyrics about love, toxicity, and self-awareness</li>
+            <li>Influences: 90s/00s R&amp;B, alternative &amp; hip-hop</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Essential Projects</h2>
+      <div class="card-soft">
+        <h3><span class="highlight">Sonder Son</span> (2017)</h3>
+        <p>
+          His debut studio album — intimate, storytelling-heavy, and reflective. A great starting point if you want to
+          understand his early perspective and sound.
+        </p>
+      </div>
+      <div class="card-soft">
+        <h3><span class="highlight">F*** the World</span> (EP, 2020)</h3>
+        <p>
+          A breakout moment. Moody, toxic, vulnerable — this EP pushed him to a wider audience with songs that felt
+          both catchy and brutally honest.
+        </p>
+      </div>
+      <div class="card-soft">
+        <h3><span class="highlight">WASTELAND</span> (2022)</h3>
+        <p>
+          A cinematic album with skits, storyline, and heavy themes: fame, relationships, guilt, and self-sabotage.
+        </p>
+        <p class="quote">
+          If you want to understand why people say Brent makes “toxic R&amp;B,” this album is the one.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Popular Songs to Start With</h2>
+      <ul>
+        <li>“Dead Man Walking”</li>
+        <li>“Trust”</li>
+        <li>“Been Away”</li>
+        <li>“Clouded”</li>
+        <li>“Gravity” (with DJ Dahi &amp; Tyler, The Creator)</li>
+        <li>“Poison”</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Why People Love Brent</h2>
+      <p class="quote">
+        “He makes the kind of music you play at 2 a.m. when you’re thinking about all your bad decisions.”
+      </p>
+      <ul>
+        <li>Honest, messy, and relatable lyrics</li>
+        <li>Doesn’t sound like everyone else in R&amp;B</li>
+        <li>Makes full “worlds” with his projects, not just singles</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Follow &amp; Explore</h2>
+      <p>Check him out on these platforms:</p>
+      <ul>
+        <li><a href="https://open.spotify.com/artist/3tlXnStJ1fFhdScmQeLpuG" target="_blank" rel="noopener">Spotify</a></li>
+        <li><a href="https://music.apple.com/us/artist/brent-faiyaz/1059981070" target="_blank" rel="noopener">Apple Music</a></li>
+        <li><a href="https://www.youtube.com/results?search_query=brent+faiyaz" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/brentfaiyaz/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Fan-made page about Brent Faiyaz. Built with love.
+  </footer>
+</body>
+</html>
